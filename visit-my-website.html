@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="Explore all eight websites in one place. Movies, AI tools, technology and more.">
+  <meta property="og:title" content="Visit My Website">
+  <meta property="og:description" content="Explore all my websites in one place. Choose your destination.">
+  <title>Visit My Website</title>
+  <style>
+    :root { color-scheme: dark; --bg:#080b18; --panel:rgba(20,27,51,.76); --line:rgba(150,170,255,.18); --muted:#aab4d1; --white:#f7f8ff; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; padding:36px 16px;
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--white);
+      background:
+        radial-gradient(ellipse at 15% 5%, rgba(71,91,255,.25), transparent 38%),
+        radial-gradient(ellipse at 90% 35%, rgba(155,65,255,.18), transparent 35%),
+        linear-gradient(145deg,#070a16,#0d1230 55%,#080b18);
+      display:flex; justify-content:center; align-items:center;
+    }
+    .wrap { width:100%; max-width:680px; }
+    .hero { text-align:center; margin-bottom:26px; }
+    .logo {
+      width:76px;height:76px;margin:0 auto 17px;border-radius:24px;
+      display:grid;place-items:center;font-size:34px;
+      background:linear-gradient(135deg,#526dff,#a34fff);
+      box-shadow:0 12px 42px rgba(89,95,255,.32);
+      border:1px solid rgba(255,255,255,.22);
+    }
+    h1 { margin:0; font-size:clamp(28px,6vw,42px); letter-spacing:1.5px; font-weight:850; }
+    .sub { color:var(--muted); margin:10px 0 0; font-size:15px; }
+    .tag { display:inline-block; margin-top:15px; padding:7px 12px; border:1px solid var(--line); border-radius:99px; color:#cbd3ff; font-size:12px; letter-spacing:.5px; }
+    .list { display:grid; gap:12px; }
+    .site {
+      display:flex; align-items:center; gap:14px; padding:15px 16px;
+      text-decoration:none; color:var(--white);
+      background:var(--panel); border:1px solid var(--line); border-radius:18px;
+      backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+      box-shadow:0 8px 28px rgba(0,0,0,.16);
+      transition:transform .18s ease,border-color .18s ease,background .18s ease;
+    }
+    .site:hover { transform:translateY(-2px); border-color:rgba(133,151,255,.58); background:rgba(35,43,78,.88); }
+    .ico {
+      flex:0 0 46px; width:46px;height:46px;border-radius:14px;
+      display:grid;place-items:center;font-size:21px;
+      background:linear-gradient(135deg,rgba(85,111,255,.24),rgba(171,83,255,.22));
+      border:1px solid rgba(170,180,255,.17);
+    }
+    .info { min-width:0; flex:1; }
+    .name { display:block; font-size:15px; font-weight:750; letter-spacing:.25px; }
+    .desc { display:block; margin-top:4px; color:var(--muted); font-size:12px; }
+    .arrow { color:#aebaff; font-size:22px; padding-left:4px; }
+    footer { text-align:center; color:#8994b7; font-size:12px; margin-top:25px; line-height:1.7; }
+    @media (max-width:420px) { body{padding:28px 13px;} .site{padding:13px;} .name{font-size:14px;} }
+    @media (prefers-reduced-motion: reduce) { .site{transition:none;} }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="logo" aria-hidden="true">🌐</div>
+      <h1>VISIT MY WEBSITE</h1>
+      <p class="sub">Explore all my websites in one place.</p>
+      <span class="tag">8 WEBSITES · ONE DESTINATION</span>
+    </header>
+
+    <nav class="list" aria-label="My websites">
+      <a class="site" href="https://novarix-stream.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <span class="ico">🎬</span><span class="info"><span class="name">NOVARIX STREAM</span><span class="desc">Movies &amp; Entertainment</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://mar-byzide.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+        <span class="ico">💻</span><span class="info"><span class="name">BYZIDE</span><span class="desc">Technology &amp; AI</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://multi-movies-1.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <span class="ico">🍿</span><span class="info"><span class="name">MULTI MOVIES</span><span class="desc">Movie Collection</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://movie-box-10.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+        <span class="ico">📽️</span><span class="info"><span class="name">MOVIE BOX</span><span class="desc">Movies &amp; Entertainment</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://agentic-ai-2.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <span class="ico">🤖</span><span class="info"><span class="name">AGENTIC AI</span><span class="desc">AI Agents &amp; Technology</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://ai-agents-7.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <span class="ico">🧠</span><span class="info"><span class="name">AI AGENTS</span><span class="desc">Artificial Intelligence</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://ai-video-generator-1.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <span class="ico">🎥</span><span class="info"><span class="name">AI VIDEO GENERATOR</span><span class="desc">AI Video Creation</span></span><span class="arrow">↗</span>
+      </a>
+      <a class="site" href="https://ai-automation-tools-1.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+        <span class="ico">⚙️</span><span class="info"><span class="name">AI AUTOMATION TOOLS</span><span class="desc">AI Automation &amp; Tools</span></span><span class="arrow">↗</span>
+      </a>
+    </nav>
+
+    <footer>Thank you for visiting ❤️<br>Choose a website above to explore.</footer>
+  </main>
+</body>
+</html>
